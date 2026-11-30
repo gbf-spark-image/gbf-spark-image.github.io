@@ -1,8 +1,20 @@
 {
     "x-version": "1795846889",
-    "gacha_id": "212201",
-    "latest_chara": 813,
+    "gacha_id": "212211",
+    "latest_chara": 815,
     "chara_list": [
+        {
+            "gacha_id": 815,
+            "id": "3040688000",
+            "name": "Veight",
+            "weapon": "Azoth Spire"
+        },
+        {
+            "gacha_id": 814,
+            "id": "3040687000",
+            "name": "Ra",
+            "weapon": "Ra en Peret"
+        },
         {
             "gacha_id": 813,
             "id": "3040685000",
