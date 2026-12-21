@@ -1,8 +1,20 @@
 {
-    "x-version": "1796353100",
-    "gacha_id": "212231",
-    "latest_chara": 815,
+    "x-version": "1797821100",
+    "gacha_id": "212261",
+    "latest_chara": 817,
     "chara_list": [
+        {
+            "gacha_id": 817,
+            "id": "3040689000",
+            "name": "Nehan",
+            "weapon": "Blooming Higan"
+        },
+        {
+            "gacha_id": 816,
+            "id": "3040690000",
+            "name": "Kumbhira",
+            "weapon": "Twelfth Cane of the Passel"
+        },
         {
             "gacha_id": 815,
             "id": "3040688000",
@@ -3509,6 +3521,10 @@
         }
     ],
     "summon_list": [
+        {
+            "id": "2040464000",
+            "name": "Fairy Princess"
+        },
         {
             "id": "2040463000",
             "name": "Poppet Hareloom"
