@@ -1,8 +1,20 @@
 {
-    "x-version": "1798175432",
-    "gacha_id": "212341",
-    "latest_chara": 817,
+    "x-version": "1798418568",
+    "gacha_id": "212351",
+    "latest_chara": 819,
     "chara_list": [
+        {
+            "gacha_id": 819,
+            "id": "3040695000",
+            "name": "Nozuchi",
+            "weapon": "Tsuchinuckle"
+        },
+        {
+            "gacha_id": 818,
+            "id": "3040691000",
+            "name": "Mapra",
+            "weapon": "Spear of Great Strength"
+        },
         {
             "gacha_id": 817,
             "id": "3040689000",
@@ -3521,6 +3533,10 @@
         }
     ],
     "summon_list": [
+        {
+            "id": "2040466000",
+            "name": "Urhirsch"
+        },
         {
             "id": "2040464000",
             "name": "Fairy Princess"
