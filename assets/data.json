@@ -1,8 +1,26 @@
 {
     "x-version": "1798606564",
-    "gacha_id": "212351",
-    "latest_chara": 819,
+    "gacha_id": "212361",
+    "latest_chara": 822,
     "chara_list": [
+        {
+            "gacha_id": 822,
+            "id": "3040692000",
+            "name": "Miamint",
+            "weapon": "Tuning Blade"
+        },
+        {
+            "gacha_id": 821,
+            "id": "3040693000",
+            "name": "Belmervolk",
+            "weapon": "Hell Heat Warpile"
+        },
+        {
+            "gacha_id": 820,
+            "id": "3040694000",
+            "name": "Makara",
+            "weapon": "Shachinovus"
+        },
         {
             "gacha_id": 819,
             "id": "3040695000",
@@ -3533,6 +3551,10 @@
         }
     ],
     "summon_list": [
+        {
+            "id": "2040467000",
+            "name": "Luminary Knights"
+        },
         {
             "id": "2040466000",
             "name": "Urhirsch"
